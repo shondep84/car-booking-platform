@@ -105,7 +105,7 @@ export default function Footer() {
 
       {/* scroll to top */}
       <button type="button" onClick={scrollToTop} aria-label="Scroll to top" 
-        className="fixed z-40 bottom-15 right-10 lg:right-1 flex h-14 w-14 items-center justify-center rounded-full border-2 border-orange-500 bg-neutral-100 text-orange-600 transition-colors hover:bg-orange-600 hover:text-white">
+        className="fixed z-40 bottom-20 right-15 lg:right-1 flex h-14 w-14 items-center justify-center rounded-full border-2 border-orange-500 bg-neutral-100 text-orange-600 transition-colors hover:bg-orange-600 hover:text-white">
         <FaChevronUp size={22} />
       </button>
     </footer>
