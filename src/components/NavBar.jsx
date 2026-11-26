@@ -19,7 +19,7 @@ function NavBar() {
 
   return (
     <header className="sticky top-0 z-50 bg-orange-600">
-      <div className="mx-auto flex h-24 max-w-[1400px] items-center justify-between -px-1">
+      <div className="mx-auto flex h-24 max-w-[1400px] items-center justify-between px-5 lg:px-6">
         {/* LEFT — Logo */}
         <Link to="/" className="flex items-center gap-2 text-white">
           <span className="text-3xl font-black tracking-tight">

@@ -39,7 +39,7 @@ const testimonial = {
 export default function Home() {
   return (
     <section>
-      <section className="relative overflow-hidden bg-slate-950 text-white">
+      <section className="w-full relative bg-slate-950 text-white">
         <div className="absolute inset-0 opacity-30">
           <img src="./cars/main-background.jpg" alt="Luxury car" className="h-full w-full object-cover" />
         </div>
@@ -178,7 +178,7 @@ export default function Home() {
                     {[0, 1, 2, 3].map((i) => (<Star key={i} size={32} fill="currentColor" strokeWidth={0}/>))}
                     <StarHalf size={32} fill="currentColor" strokeWidth={0} />
                   </div>
-                  <Quote size={44} strokeWidth={1.25} className="mr-60 text-slate-800" aria-hidden="true"/>
+                  <Quote size={44} strokeWidth={1.25} className="shrink-0 text-slate-800" aria-hidden="true"/>
                 </div>
               </div>
             </div>
@@ -186,7 +186,7 @@ export default function Home() {
 
           {/* right: photo with name card cut into the bottom-left corner */}
           <div className="relative ml-auto w-full max-w-xl pb-0 lg:pl-0">
-            <img src={testimonial.image} alt={testimonial.name} className="lg:h-[28rem] h-[30rem] lg:w-full w-130 rounded-3xl bg-neutral-200 object-cover object-top"/>
+            <img src={testimonial.image} alt={testimonial.name} className="h-[24rem] w-full max-w-full rounded-3xl bg-neutral-200 object-cover object-top sm:h-[30rem] lg:h-[28rem]"/>
 
             {/* wrapper uses the section color to "cut" the photo */}
             <div className="absolute bottom-0 left-0 -ml-6 rounded-tr-3xl bg-neutral-100 lg:px-5 px-5 pr-3 pt-3 sm:-ml-16">
